@@ -1,5 +1,5 @@
 {
-  "name": "portkill",
+  "name": "@logicwind/portkill",
   "version": "0.1.0",
   "description": "List listening ports grouped by app + working directory, then interactively kill the ones you don't want.",
   "bin": {

@@ -11,14 +11,16 @@ No dependencies. Single file. ~300 lines of plain Node.
 ### npm (recommended)
 
 ```sh
-npm i -g portkill
+npm i -g @logicwind/portkill
 ```
 
 Or run without installing:
 
 ```sh
-npx portkill
+npx @logicwind/portkill
 ```
+
+The package installs two commands on your `PATH`: `portkill` and the short alias `pk`.
 
 ### From source
 
