@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "description": "List listening ports grouped by app + working directory, then interactively kill the ones you don't want.",
   "bin": {
-    "portkill": "./portkill.js",
-    "pk": "./portkill.js"
+    "portkill": "portkill.js",
+    "pk": "portkill.js"
   },
   "main": "portkill.js",
   "files": [
