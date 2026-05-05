@@ -1,0 +1,47 @@
+{
+  "name": "portkill",
+  "version": "0.1.0",
+  "description": "List listening ports grouped by app + working directory, then interactively kill the ones you don't want.",
+  "bin": {
+    "portkill": "./portkill.js",
+    "pk": "./portkill.js"
+  },
+  "main": "portkill.js",
+  "files": [
+    "portkill.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node portkill.js",
+    "test": "node portkill.js --help >/dev/null && echo ok"
+  },
+  "keywords": [
+    "port",
+    "kill",
+    "lsof",
+    "cli",
+    "process",
+    "ports",
+    "dev",
+    "listening",
+    "tcp"
+  ],
+  "author": "Nachiket Patel <nachiket@logicwind.com> (https://logicwind.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  },
+  "os": [
+    "darwin",
+    "linux"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/logicwind/portkill.git"
+  },
+  "homepage": "https://github.com/logicwind/portkill#readme",
+  "bugs": {
+    "url": "https://github.com/logicwind/portkill/issues"
+  }
+}

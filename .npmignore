@@ -1,0 +1,5 @@
+install.sh
+.github/
+.gitignore
+*.log
+.DS_Store
